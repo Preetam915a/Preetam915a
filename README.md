@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Preetam Yadav
 
-<!--
-**Preetam915a/Preetam915a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building projects in **data analysis** and **web development**, with a focus on turning raw information
+and simple interfaces into useful tools.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Sales Performance Analysis](https://github.com/Preetam915a/Data-Analysis-Projects)
+  — Python, Pandas, and Matplotlib analysis of 9,800 retail transactions
+- [Kharar Tikana](https://github.com/Preetam915a/Kharar_Flats)
+  — responsive rental and PG listing website for Kharar
+
+## Skills
+
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+- HTML
+- CSS
+- JavaScript
+- JSON
+- Git and GitHub
+
+## Focus
+
+- Data cleaning and exploratory analysis
+- Business insight communication
+- Static web applications
+- Building a stronger project portfolio
